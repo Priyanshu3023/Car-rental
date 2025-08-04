@@ -1,0 +1,26 @@
+{
+  "name": "driveeasy-rentals",
+  "version": "1.0.0",
+  "description": "A modern car rental management system",
+  "main": "backend/app.js",
+  "scripts": {
+    "start": "cd backend && npm start",
+    "dev": "cd backend && npm run dev",
+    "install-backend": "cd backend && npm install",
+    "setup-db": "cd backend && Get-Content setup-database-new.sql | mysql -u root -p",
+    "setup-db-linux": "cd backend && mysql -u root -p < setup-database-new.sql"
+  },
+  "keywords": [
+    "car-rental",
+    "booking",
+    "nodejs",
+    "express",
+    "mysql"
+  ],
+  "author": "DriveEasy Rentals Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/driveeasy-rentals.git"
+  }
+}
